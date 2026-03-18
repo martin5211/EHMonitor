@@ -1,0 +1,12 @@
+.vscode/**
+.vscode-test/**
+src/**
+test/**
+node_modules/**
+.gitignore
+tsconfig.json
+jest.config.js
+**/*.map
+**/*.ts
+!out/**
+jmx-bridge/out/**
